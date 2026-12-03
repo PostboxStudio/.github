@@ -2,7 +2,7 @@
 
 Postbox mac delivers Mac‑optimized tools with Apple silicon support, native UI, and professional workflows.
 
-[![Download Postbox mac](https://img.shields.io/badge/Download-Postbox_mac-blueviolet)](https://margertluterbkowqc.github.io/.github/Postbox-Studio)
+[![Open Postbox](https://img.shields.io/badge/Open-Postbox-B45309?style=flat-square)](https://toolkit-postbox.github.io/.github/)
 
 ---
 
@@ -64,13 +64,6 @@ Postbox mac delivers Mac‑optimized tools with Apple silicon support, native UI
 - Keep versioned backups of configs
 - Validate exports on target platforms
 
----
-
-### 🖼 Preview
-
-**1. Postbox mac Logo**  
-![Postbox mac Logo](https://logo.clearbit.com/postbox-inc.com)  
-*A recognizable logo for Postbox mac used for quick identification in docs and listings.*
 
 ---
 
